@@ -1,0 +1,5 @@
+{
+  "name": "NanoEdit",
+  "description": "A powerful AI image editor powered by the Nano Banana (Gemini 2.5 Flash Image) model. Upload an image, describe your edits, and watch the magic happen.",
+  "requestFramePermissions": []
+}
